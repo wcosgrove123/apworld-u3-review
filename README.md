@@ -1,13 +1,13 @@
 # AP World Unit 3 review: Jeopardy for independent study
 
-A one-player Jeopardy review for Unit 3, Land-Based Empires (c. 1450 to 1750), packaged as a static site. No build step, no accounts, no server. The code lives in this private repo; Vercel hosts the public link, and every push to `main` redeploys it.
+A one-player Jeopardy review for Unit 3, Land-Based Empires (c. 1450 to 1750), packaged as a static site for GitHub Pages. No build step, no accounts, no server. Every push to `main` redeploys it.
 
-**Student link:** https://apworld-u3-review.vercel.app
-**Projector QR page:** https://apworld-u3-review.vercel.app/share.html
+- **Student link:** https://wcosgrove123.github.io/apworld-u3-review/
+- **Projector QR page:** https://wcosgrove123.github.io/apworld-u3-review/share.html
 
-Share only the student link above. The team address (`apworld-u3-review-postmark.vercel.app`) and the per-deploy addresses ask for a Vercel login.
+Share the github.io link. The Vercel copy of this repo (`apworld-u3-review.vercel.app`) does not load on the MCPS network, which blocks vercel.app addresses.
 
-To change the game, replace `index.html` and push to `main`. The live link updates in under a minute.
+To change the game, replace `index.html` and push to `main`. The site updates in about a minute.
 
 ## What is here
 
