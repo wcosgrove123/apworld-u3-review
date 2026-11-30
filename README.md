@@ -2,6 +2,13 @@
 
 A one-player Jeopardy review for Unit 3, Land-Based Empires (c. 1450 to 1750), packaged as a static site. No build step, no accounts, no server. The code lives in this private repo; Vercel hosts the public link, and every push to `main` redeploys it.
 
+**Student link:** https://apworld-u3-review.vercel.app
+**Projector QR page:** https://apworld-u3-review.vercel.app/share.html
+
+Share only the student link above. The team address (`apworld-u3-review-postmark.vercel.app`) and the per-deploy addresses ask for a Vercel login.
+
+To change the game, replace `index.html` and push to `main`. The live link updates in under a minute.
+
 ## What is here
 
 | File | What it is |
