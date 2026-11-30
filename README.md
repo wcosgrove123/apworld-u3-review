@@ -13,14 +13,17 @@ To change the game, replace `index.html` and push to `main`. The site updates in
 
 | File | What it is |
 |---|---|
-| `index.html` | The game students open. Two rounds of 30 clues, two Final Jeopardy questions, honest self-checking, and a study list of every missed clue with its answer. |
+| `index.html` | The game. Three ways to play: Solo, Face-off, and Class. Two rounds of 30 clues and two Final Jeopardy questions. |
 | `share.html` | For the projector: the link as a QR code. Not linked from the game. |
 | `404.html` | Sends a mistyped link back to the game. |
 
 ## How it works
 
-- Students pick a clue, answer it in their head or type it, check the answer, and mark themselves. Right answers add points; misses go on their study list.
-- Progress saves in the student's browser (localStorage) on the device they play on. Nothing to log into. A new device or a cleared browser starts fresh.
+- **Solo** (the default): pick a clue, answer it in your head or type it, check the answer, and mark yourself, or press "I don't know." Misses go on a study list.
+- **Face-off**: two players on one screen. Player 1 buzzes with the A key and Player 2 with L, or they tap their buzzers. Right wins the points and the next pick; wrong loses the points.
+- **Class**: the whiteboard game for pods, with a save for each class period and a pods menu (2 to 10) in Settings. The Teacher key button shows only when the address ends in `?teacher`.
+- The gear on every top bar, or the cards on the home screen, switch modes. Each mode keeps its own save, so switching never erases a game. A link can pick the mode: `?mode=solo`, `?mode=faceoff`, or `?mode=class`.
+- Progress saves in the browser (localStorage) on the device people play on. Nothing to log into. A new device or a cleared browser starts fresh.
 - Trap Check clues explain the five traps (wrong time, wrong place, too far, off-question, wrong actor) on screen, so students who have not seen them can still play.
 
 ## Sources
